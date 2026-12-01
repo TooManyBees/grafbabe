@@ -1,5 +1,7 @@
 #[cfg(serve_included)]
 use grafbabe_macros::{include_dir_etag, include_dir_root};
+#[cfg(not(serve_included))]
+use grafbabe_macros as _;
 use std::borrow::Cow;
 use std::io::Error;
 
